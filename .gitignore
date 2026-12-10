@@ -1,7 +1,15 @@
-node_modules/
-.next/
-out/
-freebuff-sites-build/
-.env*
-preview-*.png
+node_modules
+.next
+.open-next
+.wrangler
+freebuff-sites-build
+*.tsbuildinfo
+next-env.d.ts
 .DS_Store
+.env*
+/freebuff-sites-build/
+/.open-next/
+/.wrangler/
+
+# local preview screenshots
+preview-*.png
