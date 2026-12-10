@@ -1,0 +1,7 @@
+node_modules/
+.next/
+out/
+freebuff-sites-build/
+.env*
+preview-*.png
+.DS_Store
